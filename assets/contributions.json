@@ -1,8 +1,8 @@
 {
   "source": "https://github.com/users/heyixuan2/contributions",
   "from": "2025-11-30",
-  "to": "2026-11-29",
-  "total": 22977,
+  "to": "2026-11-30",
+  "total": 23370,
   "days": [
     {
       "date": "2025-11-30",
@@ -2184,16 +2184,22 @@
     },
     {
       "date": "2026-11-28",
-      "count": 482,
+      "count": 492,
       "level": 2,
       "weekday": 6
     },
     {
       "date": "2026-11-29",
+      "count": 383,
+      "level": 2,
+      "weekday": 0
+    },
+    {
+      "date": "2026-11-30",
       "count": 0,
       "level": 0,
-      "weekday": 0
+      "weekday": 1
     }
   ],
-  "updated": "2026-11-29T03:28:39.259Z"
+  "updated": "2026-11-30T03:31:12.202Z"
 }
