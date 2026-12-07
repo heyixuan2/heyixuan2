@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="488" viewBox="0 0 960 488" role="img" aria-labelledby="title desc"><title id="title">Yixuan He — 27,387 contributions</title><desc id="desc">Publicly visible GitHub calendar, 2025-12-07 to 2026-12-06. One glass cuboid per day. Orange tint and height both encode GitHub's five ordinal activity levels, not a linear count scale. Clear low plinths mark zero-contribution days. Exact daily counts remain in this SVG and the adjacent JSON data. Activity is not a measure of impact. Static edition.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="488" viewBox="0 0 960 488" role="img" aria-labelledby="title desc"><title id="title">Yixuan He — 31,684 contributions</title><desc id="desc">Publicly visible GitHub calendar, 2025-12-07 to 2026-12-07. One glass cuboid per day. Orange tint and height both encode GitHub's five ordinal activity levels, not a linear count scale. Clear low plinths mark zero-contribution days. Exact daily counts remain in this SVG and the adjacent JSON data. Activity is not a measure of impact. Static edition.</desc>
 <defs><linearGradient id="front-0" x1="0" y1="0" x2="1" y2=".12">
 <stop stop-color="#b5b7ad" stop-opacity="0.45"/><stop offset=".1" stop-color="#fffaf0" stop-opacity="0.62"/>
 <stop offset=".2" stop-color="#b5b7ad" stop-opacity="0.36000000000000004"/><stop offset=".55" stop-color="#b5b7ad" stop-opacity="0.30600000000000005"/>
@@ -152,26 +152,27 @@
 <path d="M0,0L6,8 18,6" fill="none" stroke="#fff6e7" stroke-opacity=".7" stroke-width=".7"/></g>
 </defs>
 <style>text{font-family:Arial,Helvetica,sans-serif;fill:#f3efe6;font-size:13px} .muted{fill:#b9b4aa} .mono{font-family:Menlo,Consolas,monospace} .day{opacity:1}</style><rect width="100%" height="100%" fill="url(#paper-light)"/><rect width="100%" height="100%" filter="url(#paper-grain)" opacity=".025"/>
-<text x="928" y="50" text-anchor="end" style="font-size:38px;font-weight:700;letter-spacing:-1px">27,387</text>
+<text x="928" y="50" text-anchor="end" style="font-size:38px;font-weight:700;letter-spacing:-1px">31,684</text>
 <text x="928" y="72" text-anchor="end" class="muted">Contributions</text>
-<text x="32" y="50" class="muted">Dec 7, 2025 — Dec 6, 2026</text>
+<text x="32" y="50" class="muted">Dec 7, 2025 — Dec 7, 2026</text>
 <path d="M32 91.5H928" stroke="#414345" stroke-width="1"/>
 <g class="ground-shadows" filter="url(#soft-shadow)" aria-hidden="true">
-<polygon transform="translate(861.8 148)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(861.8 148)" points="0,0 9.41,-1.6 24.37,17.58 29.97,25.78 20.56,27.38 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(846.38 150.62)" points="0,0 9.41,-1.6 21.25,13.62 26.85,21.82 17.44,23.42 5.6,8.2" fill="url(#ground-shadow)"/>
-<polygon transform="translate(830.96 153.24)" points="0,0 9.41,-1.6 21.25,13.62 26.85,21.82 17.44,23.42 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(830.96 153.24)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(815.54 155.86)" points="0,0 9.41,-1.6 21.25,13.62 26.85,21.82 17.44,23.42 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(800.12 158.49)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(784.7 161.11)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(769.28 163.73)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(869.5 166)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(753.87 166.35)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
-<polygon transform="translate(854.08 168.62)" points="0,0 9.41,-1.6 27.49,21.54 33.09,29.74 23.68,31.34 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(854.08 168.62)" points="0,0 9.41,-1.6 24.37,17.58 29.97,25.78 20.56,27.38 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(738.45 168.97)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(838.66 171.24)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(723.03 171.59)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(823.24 173.86)" points="0,0 9.41,-1.6 21.25,13.62 26.85,21.82 17.44,23.42 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(707.61 174.21)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
-<polygon transform="translate(807.82 176.49)" points="0,0 9.41,-1.6 24.37,17.58 29.97,25.78 20.56,27.38 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(807.82 176.49)" points="0,0 9.41,-1.6 21.25,13.62 26.85,21.82 17.44,23.42 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(692.19 176.83)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(792.4 179.11)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(676.77 179.46)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
@@ -179,10 +180,10 @@
 <polygon transform="translate(661.35 182.08)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(761.57 184.35)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(645.93 184.7)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
-<polygon transform="translate(861.78 186.62)" points="0,0 9.41,-1.6 21.25,13.62 26.85,21.82 17.44,23.42 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(861.78 186.62)" points="0,0 9.41,-1.6 27.49,21.54 33.09,29.74 23.68,31.34 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(746.15 186.97)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(630.51 187.32)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
-<polygon transform="translate(846.36 189.24)" points="0,0 9.41,-1.6 21.25,13.62 26.85,21.82 17.44,23.42 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(846.36 189.24)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(730.73 189.59)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(615.09 189.94)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(830.94 191.86)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
@@ -204,15 +205,15 @@
 <polygon transform="translate(753.85 204.97)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(638.21 205.32)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(522.58 205.67)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
-<polygon transform="translate(854.06 207.24)" points="0,0 9.41,-1.6 24.37,17.58 29.97,25.78 20.56,27.38 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(854.06 207.24)" points="0,0 9.41,-1.6 21.25,13.62 26.85,21.82 17.44,23.42 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(738.43 207.59)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(622.79 207.94)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(507.16 208.29)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(838.64 209.86)" points="0,0 9.41,-1.6 21.25,13.62 26.85,21.82 17.44,23.42 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(723.01 210.21)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
-<polygon transform="translate(607.37 210.56)" points="0,0 9.41,-1.6 21.25,13.62 26.85,21.82 17.44,23.42 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(607.37 210.56)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(491.74 210.91)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
-<polygon transform="translate(823.22 212.49)" points="0,0 9.41,-1.6 24.37,17.58 29.97,25.78 20.56,27.38 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(823.22 212.49)" points="0,0 9.41,-1.6 21.25,13.62 26.85,21.82 17.44,23.42 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(707.59 212.83)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(591.95 213.18)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(476.32 213.53)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
@@ -228,12 +229,12 @@
 <polygon transform="translate(661.33 220.7)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(545.7 221.05)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(430.06 221.4)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
-<polygon transform="translate(877.18 222.62)" points="0,0 9.41,-1.6 24.37,17.58 29.97,25.78 20.56,27.38 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(877.18 222.62)" points="0,0 9.41,-1.6 27.49,21.54 33.09,29.74 23.68,31.34 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(761.55 222.97)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(645.91 223.32)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(530.28 223.67)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(414.64 224.02)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
-<polygon transform="translate(861.76 225.24)" points="0,0 9.41,-1.6 24.37,17.58 29.97,25.78 20.56,27.38 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(861.76 225.24)" points="0,0 9.41,-1.6 21.25,13.62 26.85,21.82 17.44,23.42 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(746.13 225.59)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(630.49 225.94)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(514.86 226.29)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
@@ -243,7 +244,7 @@
 <polygon transform="translate(615.07 228.56)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(499.44 228.91)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(383.8 229.26)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
-<polygon transform="translate(830.92 230.49)" points="0,0 9.41,-1.6 27.49,21.54 33.09,29.74 23.68,31.34 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(830.92 230.49)" points="0,0 9.41,-1.6 24.37,17.58 29.97,25.78 20.56,27.38 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(715.29 230.83)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(599.65 231.18)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(484.02 231.53)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
@@ -263,7 +264,7 @@
 <polygon transform="translate(553.4 239.05)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(437.76 239.4)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(322.13 239.74)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
-<polygon transform="translate(884.88 240.62)" points="0,0 9.41,-1.6 21.25,13.62 26.85,21.82 17.44,23.42 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(884.88 240.62)" points="0,0 9.41,-1.6 27.49,21.54 33.09,29.74 23.68,31.34 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(769.25 240.97)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(653.61 241.32)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(537.98 241.67)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
@@ -275,13 +276,13 @@
 <polygon transform="translate(522.56 244.29)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(406.92 244.64)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(291.29 244.99)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
-<polygon transform="translate(854.04 245.86)" points="0,0 9.41,-1.6 21.25,13.62 26.85,21.82 17.44,23.42 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(854.04 245.86)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(738.41 246.21)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(622.77 246.56)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(507.14 246.91)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(391.5 247.26)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(275.87 247.61)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
-<polygon transform="translate(838.62 248.49)" points="0,0 9.41,-1.6 21.25,13.62 26.85,21.82 17.44,23.42 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(838.62 248.49)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(722.99 248.83)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(607.35 249.18)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(491.72 249.53)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
@@ -305,7 +306,7 @@
 <polygon transform="translate(445.46 257.4)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(329.83 257.74)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(214.19 258.09)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
-<polygon transform="translate(892.58 258.62)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(892.58 258.62)" points="0,0 9.41,-1.6 21.25,13.62 26.85,21.82 17.44,23.42 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(776.95 258.97)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(661.31 259.32)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(545.68 259.67)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
@@ -326,7 +327,7 @@
 <polygon transform="translate(399.2 265.26)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(283.57 265.61)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(167.93 265.96)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
-<polygon transform="translate(846.32 266.49)" points="0,0 9.41,-1.6 24.37,17.58 29.97,25.78 20.56,27.38 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(846.32 266.49)" points="0,0 9.41,-1.6 21.25,13.62 26.85,21.82 17.44,23.42 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(730.69 266.83)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(615.05 267.18)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(499.42 267.53)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
@@ -334,7 +335,7 @@
 <polygon transform="translate(268.15 268.23)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(152.52 268.58)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(830.9 269.11)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
-<polygon transform="translate(715.27 269.46)" points="0,0 9.41,-1.6 21.25,13.62 26.85,21.82 17.44,23.42 5.6,8.2" fill="url(#ground-shadow)"/>
+<polygon transform="translate(715.27 269.46)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(599.63 269.8)" points="0,0 9.41,-1.6 18.13,9.66 23.73,17.86 14.32,19.46 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(484 270.15)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(368.37 270.5)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
@@ -523,62 +524,63 @@
 <polygon transform="translate(121.62 389.68)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
 <polygon transform="translate(106.2 392.31)" points="0,0 9.41,-1.6 15.01,5.7 20.61,13.9 11.2,15.5 5.6,8.2" fill="url(#ground-shadow)"/>
 </g>
-<g class="day" transform="translate(861.8 148)" style="--delay:2.860s" data-date="2026-12-06" data-count="0" data-level="0" data-height="5"><title>2026-12-06: 0 contributions</title><use href="#glass-day-0"/></g>
+<g class="day" transform="translate(861.8 148)" style="--delay:2.860s" data-date="2026-12-06" data-count="921" data-level="3" data-height="23"><title>2026-12-06: 921 contributions</title><use href="#glass-day-3"/></g>
 <g class="day" transform="translate(846.38 150.62)" style="--delay:2.805s" data-date="2026-11-29" data-count="445" data-level="2" data-height="17"><title>2026-11-29: 445 contributions</title><use href="#glass-day-2"/></g>
-<g class="day" transform="translate(830.96 153.24)" style="--delay:2.750s" data-date="2026-11-22" data-count="328" data-level="2" data-height="17"><title>2026-11-22: 328 contributions</title><use href="#glass-day-2"/></g>
+<g class="day" transform="translate(830.96 153.24)" style="--delay:2.750s" data-date="2026-11-22" data-count="328" data-level="1" data-height="11"><title>2026-11-22: 328 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(815.54 155.86)" style="--delay:2.695s" data-date="2026-11-15" data-count="419" data-level="2" data-height="17"><title>2026-11-15: 419 contributions</title><use href="#glass-day-2"/></g>
 <g class="day" transform="translate(800.12 158.49)" style="--delay:2.640s" data-date="2026-11-08" data-count="223" data-level="1" data-height="11"><title>2026-11-08: 223 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(784.7 161.11)" style="--delay:2.585s" data-date="2026-11-01" data-count="34" data-level="1" data-height="11"><title>2026-11-01: 34 contributions</title><use href="#glass-day-1"/></g>
-<g class="day" transform="translate(769.28 163.73)" style="--delay:2.530s" data-date="2026-10-25" data-count="198" data-level="1" data-height="11"><title>2026-10-25: 198 contributions</title><use href="#glass-day-1"/></g>
+<g class="day" transform="translate(769.28 163.73)" style="--delay:2.530s" data-date="2026-10-25" data-count="220" data-level="1" data-height="11"><title>2026-10-25: 220 contributions</title><use href="#glass-day-1"/></g>
+<g class="day" transform="translate(869.5 166)" style="--delay:2.860s" data-date="2026-12-07" data-count="0" data-level="0" data-height="5"><title>2026-12-07: 0 contributions</title><use href="#glass-day-0"/></g>
 <g class="day" transform="translate(753.87 166.35)" style="--delay:2.475s" data-date="2026-10-18" data-count="137" data-level="1" data-height="11"><title>2026-10-18: 137 contributions</title><use href="#glass-day-1"/></g>
-<g class="day" transform="translate(854.08 168.62)" style="--delay:2.805s" data-date="2026-11-30" data-count="990" data-level="4" data-height="29"><title>2026-11-30: 990 contributions</title><use href="#glass-day-4"/></g>
+<g class="day" transform="translate(854.08 168.62)" style="--delay:2.805s" data-date="2026-11-30" data-count="1014" data-level="3" data-height="23"><title>2026-11-30: 1,014 contributions</title><use href="#glass-day-3"/></g>
 <g class="day" transform="translate(738.45 168.97)" style="--delay:2.420s" data-date="2026-10-11" data-count="70" data-level="1" data-height="11"><title>2026-10-11: 70 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(838.66 171.24)" style="--delay:2.750s" data-date="2026-11-23" data-count="171" data-level="1" data-height="11"><title>2026-11-23: 171 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(723.03 171.59)" style="--delay:2.365s" data-date="2026-10-04" data-count="179" data-level="1" data-height="11"><title>2026-10-04: 179 contributions</title><use href="#glass-day-1"/></g>
-<g class="day" transform="translate(823.24 173.86)" style="--delay:2.695s" data-date="2026-11-16" data-count="488" data-level="2" data-height="17"><title>2026-11-16: 488 contributions</title><use href="#glass-day-2"/></g>
+<g class="day" transform="translate(823.24 173.86)" style="--delay:2.695s" data-date="2026-11-16" data-count="490" data-level="2" data-height="17"><title>2026-11-16: 490 contributions</title><use href="#glass-day-2"/></g>
 <g class="day" transform="translate(707.61 174.21)" style="--delay:2.310s" data-date="2026-09-27" data-count="171" data-level="1" data-height="11"><title>2026-09-27: 171 contributions</title><use href="#glass-day-1"/></g>
-<g class="day" transform="translate(807.82 176.49)" style="--delay:2.640s" data-date="2026-11-09" data-count="728" data-level="3" data-height="23"><title>2026-11-09: 728 contributions</title><use href="#glass-day-3"/></g>
+<g class="day" transform="translate(807.82 176.49)" style="--delay:2.640s" data-date="2026-11-09" data-count="728" data-level="2" data-height="17"><title>2026-11-09: 728 contributions</title><use href="#glass-day-2"/></g>
 <g class="day" transform="translate(692.19 176.83)" style="--delay:2.255s" data-date="2026-09-20" data-count="180" data-level="1" data-height="11"><title>2026-09-20: 180 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(792.4 179.11)" style="--delay:2.585s" data-date="2026-11-02" data-count="108" data-level="1" data-height="11"><title>2026-11-02: 108 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(676.77 179.46)" style="--delay:2.200s" data-date="2026-09-13" data-count="1" data-level="1" data-height="11"><title>2026-09-13: 1 contributions</title><use href="#glass-day-1"/></g>
-<g class="day" transform="translate(776.98 181.73)" style="--delay:2.530s" data-date="2026-10-26" data-count="28" data-level="1" data-height="11"><title>2026-10-26: 28 contributions</title><use href="#glass-day-1"/></g>
+<g class="day" transform="translate(776.98 181.73)" style="--delay:2.530s" data-date="2026-10-26" data-count="32" data-level="1" data-height="11"><title>2026-10-26: 32 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(661.35 182.08)" style="--delay:2.145s" data-date="2026-09-06" data-count="161" data-level="1" data-height="11"><title>2026-09-06: 161 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(761.57 184.35)" style="--delay:2.475s" data-date="2026-10-19" data-count="187" data-level="1" data-height="11"><title>2026-10-19: 187 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(645.93 184.7)" style="--delay:2.090s" data-date="2026-08-30" data-count="135" data-level="1" data-height="11"><title>2026-08-30: 135 contributions</title><use href="#glass-day-1"/></g>
-<g class="day" transform="translate(861.78 186.62)" style="--delay:2.805s" data-date="2026-12-01" data-count="577" data-level="2" data-height="17"><title>2026-12-01: 577 contributions</title><use href="#glass-day-2"/></g>
+<g class="day" transform="translate(861.78 186.62)" style="--delay:2.805s" data-date="2026-12-01" data-count="1384" data-level="4" data-height="29"><title>2026-12-01: 1,384 contributions</title><use href="#glass-day-4"/></g>
 <g class="day" transform="translate(746.15 186.97)" style="--delay:2.420s" data-date="2026-10-12" data-count="99" data-level="1" data-height="11"><title>2026-10-12: 99 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(630.51 187.32)" style="--delay:2.035s" data-date="2026-08-23" data-count="19" data-level="1" data-height="11"><title>2026-08-23: 19 contributions</title><use href="#glass-day-1"/></g>
-<g class="day" transform="translate(846.36 189.24)" style="--delay:2.750s" data-date="2026-11-24" data-count="340" data-level="2" data-height="17"><title>2026-11-24: 340 contributions</title><use href="#glass-day-2"/></g>
+<g class="day" transform="translate(846.36 189.24)" style="--delay:2.750s" data-date="2026-11-24" data-count="340" data-level="1" data-height="11"><title>2026-11-24: 340 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(730.73 189.59)" style="--delay:2.365s" data-date="2026-10-05" data-count="233" data-level="1" data-height="11"><title>2026-10-05: 233 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(615.09 189.94)" style="--delay:1.980s" data-date="2026-08-16" data-count="62" data-level="1" data-height="11"><title>2026-08-16: 62 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(830.94 191.86)" style="--delay:2.695s" data-date="2026-11-17" data-count="221" data-level="1" data-height="11"><title>2026-11-17: 221 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(715.31 192.21)" style="--delay:2.310s" data-date="2026-09-28" data-count="104" data-level="1" data-height="11"><title>2026-09-28: 104 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(599.67 192.56)" style="--delay:1.925s" data-date="2026-08-09" data-count="0" data-level="0" data-height="5"><title>2026-08-09: 0 contributions</title><use href="#glass-day-0"/></g>
-<g class="day" transform="translate(815.52 194.49)" style="--delay:2.640s" data-date="2026-11-10" data-count="311" data-level="1" data-height="11"><title>2026-11-10: 311 contributions</title><use href="#glass-day-1"/></g>
+<g class="day" transform="translate(815.52 194.49)" style="--delay:2.640s" data-date="2026-11-10" data-count="322" data-level="1" data-height="11"><title>2026-11-10: 322 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(699.89 194.83)" style="--delay:2.255s" data-date="2026-09-21" data-count="86" data-level="1" data-height="11"><title>2026-09-21: 86 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(584.25 195.18)" style="--delay:1.870s" data-date="2026-08-02" data-count="3" data-level="1" data-height="11"><title>2026-08-02: 3 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(800.1 197.11)" style="--delay:2.585s" data-date="2026-11-03" data-count="33" data-level="1" data-height="11"><title>2026-11-03: 33 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(684.47 197.46)" style="--delay:2.200s" data-date="2026-09-14" data-count="0" data-level="0" data-height="5"><title>2026-09-14: 0 contributions</title><use href="#glass-day-0"/></g>
 <g class="day" transform="translate(568.83 197.8)" style="--delay:1.815s" data-date="2026-07-26" data-count="8" data-level="1" data-height="11"><title>2026-07-26: 8 contributions</title><use href="#glass-day-1"/></g>
-<g class="day" transform="translate(784.68 199.73)" style="--delay:2.530s" data-date="2026-10-27" data-count="100" data-level="1" data-height="11"><title>2026-10-27: 100 contributions</title><use href="#glass-day-1"/></g>
+<g class="day" transform="translate(784.68 199.73)" style="--delay:2.530s" data-date="2026-10-27" data-count="104" data-level="1" data-height="11"><title>2026-10-27: 104 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(669.05 200.08)" style="--delay:2.145s" data-date="2026-09-07" data-count="72" data-level="1" data-height="11"><title>2026-09-07: 72 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(553.42 200.43)" style="--delay:1.760s" data-date="2026-07-19" data-count="3" data-level="1" data-height="11"><title>2026-07-19: 3 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(769.27 202.35)" style="--delay:2.475s" data-date="2026-10-20" data-count="56" data-level="1" data-height="11"><title>2026-10-20: 56 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(653.63 202.7)" style="--delay:2.090s" data-date="2026-08-31" data-count="128" data-level="1" data-height="11"><title>2026-08-31: 128 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(538 203.05)" style="--delay:1.705s" data-date="2026-07-12" data-count="0" data-level="0" data-height="5"><title>2026-07-12: 0 contributions</title><use href="#glass-day-0"/></g>
-<g class="day" transform="translate(869.48 204.62)" style="--delay:2.805s" data-date="2026-12-02" data-count="972" data-level="4" data-height="29"><title>2026-12-02: 972 contributions</title><use href="#glass-day-4"/></g>
+<g class="day" transform="translate(869.48 204.62)" style="--delay:2.805s" data-date="2026-12-02" data-count="1553" data-level="4" data-height="29"><title>2026-12-02: 1,553 contributions</title><use href="#glass-day-4"/></g>
 <g class="day" transform="translate(753.85 204.97)" style="--delay:2.420s" data-date="2026-10-13" data-count="126" data-level="1" data-height="11"><title>2026-10-13: 126 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(638.21 205.32)" style="--delay:2.035s" data-date="2026-08-24" data-count="27" data-level="1" data-height="11"><title>2026-08-24: 27 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(522.58 205.67)" style="--delay:1.650s" data-date="2026-07-05" data-count="24" data-level="1" data-height="11"><title>2026-07-05: 24 contributions</title><use href="#glass-day-1"/></g>
-<g class="day" transform="translate(854.06 207.24)" style="--delay:2.750s" data-date="2026-11-25" data-count="683" data-level="3" data-height="23"><title>2026-11-25: 683 contributions</title><use href="#glass-day-3"/></g>
+<g class="day" transform="translate(854.06 207.24)" style="--delay:2.750s" data-date="2026-11-25" data-count="683" data-level="2" data-height="17"><title>2026-11-25: 683 contributions</title><use href="#glass-day-2"/></g>
 <g class="day" transform="translate(738.43 207.59)" style="--delay:2.365s" data-date="2026-10-06" data-count="155" data-level="1" data-height="11"><title>2026-10-06: 155 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(622.79 207.94)" style="--delay:1.980s" data-date="2026-08-17" data-count="48" data-level="1" data-height="11"><title>2026-08-17: 48 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(507.16 208.29)" style="--delay:1.595s" data-date="2026-06-28" data-count="1" data-level="1" data-height="11"><title>2026-06-28: 1 contributions</title><use href="#glass-day-1"/></g>
-<g class="day" transform="translate(838.64 209.86)" style="--delay:2.695s" data-date="2026-11-18" data-count="529" data-level="2" data-height="17"><title>2026-11-18: 529 contributions</title><use href="#glass-day-2"/></g>
+<g class="day" transform="translate(838.64 209.86)" style="--delay:2.695s" data-date="2026-11-18" data-count="531" data-level="2" data-height="17"><title>2026-11-18: 531 contributions</title><use href="#glass-day-2"/></g>
 <g class="day" transform="translate(723.01 210.21)" style="--delay:2.310s" data-date="2026-09-29" data-count="154" data-level="1" data-height="11"><title>2026-09-29: 154 contributions</title><use href="#glass-day-1"/></g>
-<g class="day" transform="translate(607.37 210.56)" style="--delay:1.925s" data-date="2026-08-10" data-count="355" data-level="2" data-height="17"><title>2026-08-10: 355 contributions</title><use href="#glass-day-2"/></g>
+<g class="day" transform="translate(607.37 210.56)" style="--delay:1.925s" data-date="2026-08-10" data-count="355" data-level="1" data-height="11"><title>2026-08-10: 355 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(491.74 210.91)" style="--delay:1.540s" data-date="2026-06-21" data-count="0" data-level="0" data-height="5"><title>2026-06-21: 0 contributions</title><use href="#glass-day-0"/></g>
-<g class="day" transform="translate(823.22 212.49)" style="--delay:2.640s" data-date="2026-11-11" data-count="665" data-level="3" data-height="23"><title>2026-11-11: 665 contributions</title><use href="#glass-day-3"/></g>
+<g class="day" transform="translate(823.22 212.49)" style="--delay:2.640s" data-date="2026-11-11" data-count="667" data-level="2" data-height="17"><title>2026-11-11: 667 contributions</title><use href="#glass-day-2"/></g>
 <g class="day" transform="translate(707.59 212.83)" style="--delay:2.255s" data-date="2026-09-22" data-count="133" data-level="1" data-height="11"><title>2026-09-22: 133 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(591.95 213.18)" style="--delay:1.870s" data-date="2026-08-03" data-count="8" data-level="1" data-height="11"><title>2026-08-03: 8 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(476.32 213.53)" style="--delay:1.485s" data-date="2026-06-14" data-count="2" data-level="1" data-height="11"><title>2026-06-14: 2 contributions</title><use href="#glass-day-1"/></g>
@@ -594,12 +596,12 @@
 <g class="day" transform="translate(661.33 220.7)" style="--delay:2.090s" data-date="2026-09-01" data-count="50" data-level="1" data-height="11"><title>2026-09-01: 50 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(545.7 221.05)" style="--delay:1.705s" data-date="2026-07-13" data-count="0" data-level="0" data-height="5"><title>2026-07-13: 0 contributions</title><use href="#glass-day-0"/></g>
 <g class="day" transform="translate(430.06 221.4)" style="--delay:1.320s" data-date="2026-05-24" data-count="0" data-level="0" data-height="5"><title>2026-05-24: 0 contributions</title><use href="#glass-day-0"/></g>
-<g class="day" transform="translate(877.18 222.62)" style="--delay:2.805s" data-date="2026-12-03" data-count="817" data-level="3" data-height="23"><title>2026-12-03: 817 contributions</title><use href="#glass-day-3"/></g>
+<g class="day" transform="translate(877.18 222.62)" style="--delay:2.805s" data-date="2026-12-03" data-count="1464" data-level="4" data-height="29"><title>2026-12-03: 1,464 contributions</title><use href="#glass-day-4"/></g>
 <g class="day" transform="translate(761.55 222.97)" style="--delay:2.420s" data-date="2026-10-14" data-count="232" data-level="1" data-height="11"><title>2026-10-14: 232 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(645.91 223.32)" style="--delay:2.035s" data-date="2026-08-25" data-count="17" data-level="1" data-height="11"><title>2026-08-25: 17 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(530.28 223.67)" style="--delay:1.650s" data-date="2026-07-06" data-count="32" data-level="1" data-height="11"><title>2026-07-06: 32 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(414.64 224.02)" style="--delay:1.265s" data-date="2026-05-17" data-count="0" data-level="0" data-height="5"><title>2026-05-17: 0 contributions</title><use href="#glass-day-0"/></g>
-<g class="day" transform="translate(861.76 225.24)" style="--delay:2.750s" data-date="2026-11-26" data-count="724" data-level="3" data-height="23"><title>2026-11-26: 724 contributions</title><use href="#glass-day-3"/></g>
+<g class="day" transform="translate(861.76 225.24)" style="--delay:2.750s" data-date="2026-11-26" data-count="724" data-level="2" data-height="17"><title>2026-11-26: 724 contributions</title><use href="#glass-day-2"/></g>
 <g class="day" transform="translate(746.13 225.59)" style="--delay:2.365s" data-date="2026-10-07" data-count="89" data-level="1" data-height="11"><title>2026-10-07: 89 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(630.49 225.94)" style="--delay:1.980s" data-date="2026-08-18" data-count="36" data-level="1" data-height="11"><title>2026-08-18: 36 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(514.86 226.29)" style="--delay:1.595s" data-date="2026-06-29" data-count="0" data-level="0" data-height="5"><title>2026-06-29: 0 contributions</title><use href="#glass-day-0"/></g>
@@ -609,12 +611,12 @@
 <g class="day" transform="translate(615.07 228.56)" style="--delay:1.925s" data-date="2026-08-11" data-count="138" data-level="1" data-height="11"><title>2026-08-11: 138 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(499.44 228.91)" style="--delay:1.540s" data-date="2026-06-22" data-count="4" data-level="1" data-height="11"><title>2026-06-22: 4 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(383.8 229.26)" style="--delay:1.155s" data-date="2026-05-03" data-count="20" data-level="1" data-height="11"><title>2026-05-03: 20 contributions</title><use href="#glass-day-1"/></g>
-<g class="day" transform="translate(830.92 230.49)" style="--delay:2.640s" data-date="2026-11-12" data-count="1034" data-level="4" data-height="29"><title>2026-11-12: 1,034 contributions</title><use href="#glass-day-4"/></g>
+<g class="day" transform="translate(830.92 230.49)" style="--delay:2.640s" data-date="2026-11-12" data-count="1035" data-level="3" data-height="23"><title>2026-11-12: 1,035 contributions</title><use href="#glass-day-3"/></g>
 <g class="day" transform="translate(715.29 230.83)" style="--delay:2.255s" data-date="2026-09-23" data-count="126" data-level="1" data-height="11"><title>2026-09-23: 126 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(599.65 231.18)" style="--delay:1.870s" data-date="2026-08-04" data-count="68" data-level="1" data-height="11"><title>2026-08-04: 68 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(484.02 231.53)" style="--delay:1.485s" data-date="2026-06-15" data-count="2" data-level="1" data-height="11"><title>2026-06-15: 2 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(368.38 231.88)" style="--delay:1.100s" data-date="2026-04-26" data-count="0" data-level="0" data-height="5"><title>2026-04-26: 0 contributions</title><use href="#glass-day-0"/></g>
-<g class="day" transform="translate(815.5 233.11)" style="--delay:2.585s" data-date="2026-11-05" data-count="109" data-level="1" data-height="11"><title>2026-11-05: 109 contributions</title><use href="#glass-day-1"/></g>
+<g class="day" transform="translate(815.5 233.11)" style="--delay:2.585s" data-date="2026-11-05" data-count="111" data-level="1" data-height="11"><title>2026-11-05: 111 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(699.87 233.46)" style="--delay:2.200s" data-date="2026-09-16" data-count="72" data-level="1" data-height="11"><title>2026-09-16: 72 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(584.23 233.8)" style="--delay:1.815s" data-date="2026-07-28" data-count="9" data-level="1" data-height="11"><title>2026-07-28: 9 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(468.6 234.15)" style="--delay:1.430s" data-date="2026-06-08" data-count="8" data-level="1" data-height="11"><title>2026-06-08: 8 contributions</title><use href="#glass-day-1"/></g>
@@ -624,12 +626,12 @@
 <g class="day" transform="translate(568.82 236.43)" style="--delay:1.760s" data-date="2026-07-21" data-count="0" data-level="0" data-height="5"><title>2026-07-21: 0 contributions</title><use href="#glass-day-0"/></g>
 <g class="day" transform="translate(453.18 236.77)" style="--delay:1.375s" data-date="2026-06-01" data-count="0" data-level="0" data-height="5"><title>2026-06-01: 0 contributions</title><use href="#glass-day-0"/></g>
 <g class="day" transform="translate(337.55 237.12)" style="--delay:0.990s" data-date="2026-04-12" data-count="14" data-level="1" data-height="11"><title>2026-04-12: 14 contributions</title><use href="#glass-day-1"/></g>
-<g class="day" transform="translate(784.67 238.35)" style="--delay:2.475s" data-date="2026-10-22" data-count="191" data-level="1" data-height="11"><title>2026-10-22: 191 contributions</title><use href="#glass-day-1"/></g>
+<g class="day" transform="translate(784.67 238.35)" style="--delay:2.475s" data-date="2026-10-22" data-count="192" data-level="1" data-height="11"><title>2026-10-22: 192 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(669.03 238.7)" style="--delay:2.090s" data-date="2026-09-02" data-count="67" data-level="1" data-height="11"><title>2026-09-02: 67 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(553.4 239.05)" style="--delay:1.705s" data-date="2026-07-14" data-count="0" data-level="0" data-height="5"><title>2026-07-14: 0 contributions</title><use href="#glass-day-0"/></g>
 <g class="day" transform="translate(437.76 239.4)" style="--delay:1.320s" data-date="2026-05-25" data-count="0" data-level="0" data-height="5"><title>2026-05-25: 0 contributions</title><use href="#glass-day-0"/></g>
 <g class="day" transform="translate(322.13 239.74)" style="--delay:0.935s" data-date="2026-04-05" data-count="2" data-level="1" data-height="11"><title>2026-04-05: 2 contributions</title><use href="#glass-day-1"/></g>
-<g class="day" transform="translate(884.88 240.62)" style="--delay:2.805s" data-date="2026-12-04" data-count="395" data-level="2" data-height="17"><title>2026-12-04: 395 contributions</title><use href="#glass-day-2"/></g>
+<g class="day" transform="translate(884.88 240.62)" style="--delay:2.805s" data-date="2026-12-04" data-count="1298" data-level="4" data-height="29"><title>2026-12-04: 1,298 contributions</title><use href="#glass-day-4"/></g>
 <g class="day" transform="translate(769.25 240.97)" style="--delay:2.420s" data-date="2026-10-15" data-count="143" data-level="1" data-height="11"><title>2026-10-15: 143 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(653.61 241.32)" style="--delay:2.035s" data-date="2026-08-26" data-count="14" data-level="1" data-height="11"><title>2026-08-26: 14 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(537.98 241.67)" style="--delay:1.650s" data-date="2026-07-07" data-count="21" data-level="1" data-height="11"><title>2026-07-07: 21 contributions</title><use href="#glass-day-1"/></g>
@@ -641,13 +643,13 @@
 <g class="day" transform="translate(522.56 244.29)" style="--delay:1.595s" data-date="2026-06-30" data-count="0" data-level="0" data-height="5"><title>2026-06-30: 0 contributions</title><use href="#glass-day-0"/></g>
 <g class="day" transform="translate(406.92 244.64)" style="--delay:1.210s" data-date="2026-05-11" data-count="1" data-level="1" data-height="11"><title>2026-05-11: 1 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(291.29 244.99)" style="--delay:0.825s" data-date="2026-03-22" data-count="0" data-level="0" data-height="5"><title>2026-03-22: 0 contributions</title><use href="#glass-day-0"/></g>
-<g class="day" transform="translate(854.04 245.86)" style="--delay:2.695s" data-date="2026-11-20" data-count="329" data-level="2" data-height="17"><title>2026-11-20: 329 contributions</title><use href="#glass-day-2"/></g>
+<g class="day" transform="translate(854.04 245.86)" style="--delay:2.695s" data-date="2026-11-20" data-count="329" data-level="1" data-height="11"><title>2026-11-20: 329 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(738.41 246.21)" style="--delay:2.310s" data-date="2026-10-01" data-count="95" data-level="1" data-height="11"><title>2026-10-01: 95 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(622.77 246.56)" style="--delay:1.925s" data-date="2026-08-12" data-count="141" data-level="1" data-height="11"><title>2026-08-12: 141 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(507.14 246.91)" style="--delay:1.540s" data-date="2026-06-23" data-count="0" data-level="0" data-height="5"><title>2026-06-23: 0 contributions</title><use href="#glass-day-0"/></g>
 <g class="day" transform="translate(391.5 247.26)" style="--delay:1.155s" data-date="2026-05-04" data-count="11" data-level="1" data-height="11"><title>2026-05-04: 11 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(275.87 247.61)" style="--delay:0.770s" data-date="2026-03-15" data-count="1" data-level="1" data-height="11"><title>2026-03-15: 1 contributions</title><use href="#glass-day-1"/></g>
-<g class="day" transform="translate(838.62 248.49)" style="--delay:2.640s" data-date="2026-11-13" data-count="351" data-level="2" data-height="17"><title>2026-11-13: 351 contributions</title><use href="#glass-day-2"/></g>
+<g class="day" transform="translate(838.62 248.49)" style="--delay:2.640s" data-date="2026-11-13" data-count="351" data-level="1" data-height="11"><title>2026-11-13: 351 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(722.99 248.83)" style="--delay:2.255s" data-date="2026-09-24" data-count="179" data-level="1" data-height="11"><title>2026-09-24: 179 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(607.35 249.18)" style="--delay:1.870s" data-date="2026-08-05" data-count="64" data-level="1" data-height="11"><title>2026-08-05: 64 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(491.72 249.53)" style="--delay:1.485s" data-date="2026-06-16" data-count="12" data-level="1" data-height="11"><title>2026-06-16: 12 contributions</title><use href="#glass-day-1"/></g>
@@ -665,13 +667,13 @@
 <g class="day" transform="translate(460.88 254.77)" style="--delay:1.375s" data-date="2026-06-02" data-count="3" data-level="1" data-height="11"><title>2026-06-02: 3 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(345.25 255.12)" style="--delay:0.990s" data-date="2026-04-13" data-count="7" data-level="1" data-height="11"><title>2026-04-13: 7 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(229.61 255.47)" style="--delay:0.605s" data-date="2026-02-22" data-count="4" data-level="1" data-height="11"><title>2026-02-22: 4 contributions</title><use href="#glass-day-1"/></g>
-<g class="day" transform="translate(792.37 256.35)" style="--delay:2.475s" data-date="2026-10-23" data-count="101" data-level="1" data-height="11"><title>2026-10-23: 101 contributions</title><use href="#glass-day-1"/></g>
+<g class="day" transform="translate(792.37 256.35)" style="--delay:2.475s" data-date="2026-10-23" data-count="105" data-level="1" data-height="11"><title>2026-10-23: 105 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(676.73 256.7)" style="--delay:2.090s" data-date="2026-09-03" data-count="115" data-level="1" data-height="11"><title>2026-09-03: 115 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(561.1 257.05)" style="--delay:1.705s" data-date="2026-07-15" data-count="25" data-level="1" data-height="11"><title>2026-07-15: 25 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(445.46 257.4)" style="--delay:1.320s" data-date="2026-05-26" data-count="0" data-level="0" data-height="5"><title>2026-05-26: 0 contributions</title><use href="#glass-day-0"/></g>
 <g class="day" transform="translate(329.83 257.74)" style="--delay:0.935s" data-date="2026-04-06" data-count="4" data-level="1" data-height="11"><title>2026-04-06: 4 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(214.19 258.09)" style="--delay:0.550s" data-date="2026-02-15" data-count="4" data-level="1" data-height="11"><title>2026-02-15: 4 contributions</title><use href="#glass-day-1"/></g>
-<g class="day" transform="translate(892.58 258.62)" style="--delay:2.805s" data-date="2026-12-05" data-count="200" data-level="1" data-height="11"><title>2026-12-05: 200 contributions</title><use href="#glass-day-1"/></g>
+<g class="day" transform="translate(892.58 258.62)" style="--delay:2.805s" data-date="2026-12-05" data-count="556" data-level="2" data-height="17"><title>2026-12-05: 556 contributions</title><use href="#glass-day-2"/></g>
 <g class="day" transform="translate(776.95 258.97)" style="--delay:2.420s" data-date="2026-10-16" data-count="177" data-level="1" data-height="11"><title>2026-10-16: 177 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(661.31 259.32)" style="--delay:2.035s" data-date="2026-08-27" data-count="0" data-level="0" data-height="5"><title>2026-08-27: 0 contributions</title><use href="#glass-day-0"/></g>
 <g class="day" transform="translate(545.68 259.67)" style="--delay:1.650s" data-date="2026-07-08" data-count="19" data-level="1" data-height="11"><title>2026-07-08: 19 contributions</title><use href="#glass-day-1"/></g>
@@ -692,7 +694,7 @@
 <g class="day" transform="translate(399.2 265.26)" style="--delay:1.155s" data-date="2026-05-05" data-count="11" data-level="1" data-height="11"><title>2026-05-05: 11 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(283.57 265.61)" style="--delay:0.770s" data-date="2026-03-16" data-count="1" data-level="1" data-height="11"><title>2026-03-16: 1 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(167.93 265.96)" style="--delay:0.385s" data-date="2026-01-25" data-count="0" data-level="0" data-height="5"><title>2026-01-25: 0 contributions</title><use href="#glass-day-0"/></g>
-<g class="day" transform="translate(846.32 266.49)" style="--delay:2.640s" data-date="2026-11-14" data-count="687" data-level="3" data-height="23"><title>2026-11-14: 687 contributions</title><use href="#glass-day-3"/></g>
+<g class="day" transform="translate(846.32 266.49)" style="--delay:2.640s" data-date="2026-11-14" data-count="687" data-level="2" data-height="17"><title>2026-11-14: 687 contributions</title><use href="#glass-day-2"/></g>
 <g class="day" transform="translate(730.69 266.83)" style="--delay:2.255s" data-date="2026-09-25" data-count="290" data-level="1" data-height="11"><title>2026-09-25: 290 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(615.05 267.18)" style="--delay:1.870s" data-date="2026-08-06" data-count="38" data-level="1" data-height="11"><title>2026-08-06: 38 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(499.42 267.53)" style="--delay:1.485s" data-date="2026-06-17" data-count="0" data-level="0" data-height="5"><title>2026-06-17: 0 contributions</title><use href="#glass-day-0"/></g>
@@ -700,7 +702,7 @@
 <g class="day" transform="translate(268.15 268.23)" style="--delay:0.715s" data-date="2026-03-09" data-count="3" data-level="1" data-height="11"><title>2026-03-09: 3 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(152.52 268.58)" style="--delay:0.330s" data-date="2026-01-18" data-count="0" data-level="0" data-height="5"><title>2026-01-18: 0 contributions</title><use href="#glass-day-0"/></g>
 <g class="day" transform="translate(830.9 269.11)" style="--delay:2.585s" data-date="2026-11-07" data-count="84" data-level="1" data-height="11"><title>2026-11-07: 84 contributions</title><use href="#glass-day-1"/></g>
-<g class="day" transform="translate(715.27 269.46)" style="--delay:2.200s" data-date="2026-09-18" data-count="353" data-level="2" data-height="17"><title>2026-09-18: 353 contributions</title><use href="#glass-day-2"/></g>
+<g class="day" transform="translate(715.27 269.46)" style="--delay:2.200s" data-date="2026-09-18" data-count="353" data-level="1" data-height="11"><title>2026-09-18: 353 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(599.63 269.8)" style="--delay:1.815s" data-date="2026-07-30" data-count="162" data-level="1" data-height="11"><title>2026-07-30: 162 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(484 270.15)" style="--delay:1.430s" data-date="2026-06-10" data-count="0" data-level="0" data-height="5"><title>2026-06-10: 0 contributions</title><use href="#glass-day-0"/></g>
 <g class="day" transform="translate(368.37 270.5)" style="--delay:1.045s" data-date="2026-04-21" data-count="0" data-level="0" data-height="5"><title>2026-04-21: 0 contributions</title><use href="#glass-day-0"/></g>
@@ -713,7 +715,7 @@
 <g class="day" transform="translate(352.95 273.12)" style="--delay:0.990s" data-date="2026-04-14" data-count="8" data-level="1" data-height="11"><title>2026-04-14: 8 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(237.31 273.47)" style="--delay:0.605s" data-date="2026-02-23" data-count="7" data-level="1" data-height="11"><title>2026-02-23: 7 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(121.68 273.82)" style="--delay:0.220s" data-date="2026-01-04" data-count="0" data-level="0" data-height="5"><title>2026-01-04: 0 contributions</title><use href="#glass-day-0"/></g>
-<g class="day" transform="translate(800.07 274.35)" style="--delay:2.475s" data-date="2026-10-24" data-count="88" data-level="1" data-height="11"><title>2026-10-24: 88 contributions</title><use href="#glass-day-1"/></g>
+<g class="day" transform="translate(800.07 274.35)" style="--delay:2.475s" data-date="2026-10-24" data-count="91" data-level="1" data-height="11"><title>2026-10-24: 91 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(684.43 274.7)" style="--delay:2.090s" data-date="2026-09-04" data-count="33" data-level="1" data-height="11"><title>2026-09-04: 33 contributions</title><use href="#glass-day-1"/></g>
 <g class="day" transform="translate(568.8 275.05)" style="--delay:1.705s" data-date="2026-07-16" data-count="0" data-level="0" data-height="5"><title>2026-07-16: 0 contributions</title><use href="#glass-day-0"/></g>
 <g class="day" transform="translate(453.16 275.4)" style="--delay:1.320s" data-date="2026-05-27" data-count="0" data-level="0" data-height="5"><title>2026-05-27: 0 contributions</title><use href="#glass-day-0"/></g>
@@ -911,5 +913,5 @@
 <use href="#glass-key-4" transform="translate(843 417)" aria-hidden="true"/>
 <text x="877" y="424" class="muted" style="font-size:12px">More</text>
 <path d="M32 440.5H928" stroke="#414345" stroke-width=".75"/>
-<text x="32" y="464" class="muted" style="font-size:11px">GitHub public calendar · updated 2026-12-06</text>
+<text x="32" y="464" class="muted" style="font-size:11px">GitHub public calendar · updated 2026-12-07</text>
 </svg>
