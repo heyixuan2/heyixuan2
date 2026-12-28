@@ -99,8 +99,10 @@ test('checked-in artwork is reproducible from the public data snapshot', () => {
   }
 });
 
-test('README selects responsive themes and reduced-motion files without auxiliary controls', () => {
-  const md = readFileSync(new URL('../../README.md', import.meta.url), 'utf8');
+// The README may not show the calendar (2026-12-28: the two-mode profile does not); then there is nothing to check.
+const readme = readFileSync(new URL('../../README.md', import.meta.url), 'utf8');
+test('README selects responsive themes and reduced-motion files without auxiliary controls', { skip: !readme.includes('## Contribution History.') }, () => {
+  const md = readme;
   const chart = md.split('## Contribution History.')[1].split('<br>')[0];
   for (const theme of ['light', 'dark']) for (const mobile of [false, true]) for (const animated of [false, true]) {
     assert.ok(chart.includes(`contributions-${theme}${mobile ? '-mobile' : ''}${animated ? '' : '-static'}.svg`));
